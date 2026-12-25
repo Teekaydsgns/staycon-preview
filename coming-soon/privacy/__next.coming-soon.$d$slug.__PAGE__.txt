@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/staycon-preview/_next/static/chunks/12zzghlqdi8c5.js"
+4:"/staycon-preview/_next/static/chunks/1xn3phw84mzfz.js"
+5:I[39756,["$3","$4"],"default"]
+6:I[37457,["$3","$4"],"default"]
+d:I[5014,["$3","$4"],"default"]
+e:I[22016,["$3","$4"],""]
+f:I[97367,["$3","$4"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3","$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4"],"$15"]
+17:I[27201,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto w-full max-w-7xl px-5 sm:px-8 pt-4 pb-16 md:pt-6 md:pb-24","children":["$","div",null,{"className":"panel bg-mist px-5 py-14 sm:px-10 md:px-16 md:py-24","children":[["$","span",null,{"className":"tile mb-6 size-14 rounded-2xl bg-white","children":["$","$Ld",null,{"icon":{"name":"hourglass","size":24,"node":[["path",{"d":"M5 22h14","key":"ehvnwv"}],["path",{"d":"M5 2h14","key":"pdyrp9"}],["path",{"d":"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22","key":"1d314k"}],["path",{"d":"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2","key":"1vvvr6"}]]},"className":"size-7","aria-hidden":true,"strokeWidth":1.75}]}],["$","h1",null,{"className":"text-title","children":"Privacy policy"}],["$","p",null,{"className":"mt-5 max-w-xl text-lg","children":"This page is not ready yet. You can go back and look at the other types of support."}],["$","$Le",null,{"href":"/support","className":"btn btn-primary mt-8","children":[["$","$Ld",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"aria-hidden":true}],"Back to support",false]}]]}]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"privacy","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+1:[["children",{"s":"coming-soon","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy policy | StayCon"}],["$","meta","1",{"name":"description","content":"StayCon helps refugees and sanctuary seekers find trusted support services and useful information in their community, starting in Oldham."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/staycon-preview/icon.svg?icon.24b5pub5s53g1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"HXVbaM-hy54h7rJShV7OA"}
+11:null
+19:true
+9:300
+9:C
+b:"$undefined"
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"
